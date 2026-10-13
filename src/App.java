@@ -4,19 +4,17 @@ public class App {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter a password: ");
         String password = input.nextLine();
-        int passwordLength = password.length();
-        System.out.println("Password length: " + passwordLength);
-        int passwordScore;
-        if (passwordLength < 8) {
+        int passwordScore = 0;
+       
+        passwordScore += CapitalLetters.checkAllCaps(password);
+        passwordScore += CapitalLetters.checkAllLower(password);
+ 
+        passwordScore += PasswordLength.lengthChecker(password);
+        
+        
+        if ((CapitalLetters.checkAllCaps(password) == 0) || (CapitalLetters.checkAllLower(password) == 0) || (PasswordLength.lengthChecker(password) == 0)){
             passwordScore = 0;
-        } else if (passwordLength < 12) {
-            passwordScore = 10;
-        } else if (passwordLength < 16) {
-            passwordScore = 20;
-        } else {
-            passwordScore = 30;
         }
-
         System.out.println("Your password score: " + passwordScore);
        
         input.close();
