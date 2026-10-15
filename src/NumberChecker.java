@@ -11,6 +11,7 @@ public class NumberChecker {
         }
         if (numberCount == 0){
             passwordScore = 0;
+            System.out.println("Password containts no numbers ❌");
         } else if (numberCount == 1) {
             passwordScore = 5;
         } else if (numberCount == 2) {

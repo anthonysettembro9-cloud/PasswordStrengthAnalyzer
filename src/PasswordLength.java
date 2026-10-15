@@ -5,6 +5,7 @@ public class PasswordLength {
         int passwordScore = 0;
         if (passwordLength < 8) {
             passwordScore = 0;
+            System.out.println("Password is too short ❌ Must be 8 or more characters.");
         } else if (passwordLength < 12) {
             passwordScore += 10;
         } else if (passwordLength < 16) {
