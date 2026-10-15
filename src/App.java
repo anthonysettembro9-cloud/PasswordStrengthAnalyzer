@@ -21,7 +21,21 @@ public class App {
             passwordScore = 0;
         }
         System.out.println("Your password score: " + passwordScore);
-       
+        String passwordStrength= "";
+        if (passwordScore == 0) {
+            passwordStrength = "Invalid ❌";
+        } else if (passwordScore < 31) {
+            passwordStrength = "Very Weak 🔴 (1/5)";
+        } else if (passwordScore < 41) {
+            passwordStrength = "Weak 🟠 (2/5)";
+        } else if (passwordScore < 51) {
+            passwordStrength = "Moderate 🟡 (3/5)";
+        } else if (passwordScore < 66) {
+            passwordStrength = "Strong 🟢 (4/5)";
+        } else {
+            passwordStrength = "Very Strong 💪 (5/5)";
+        }
+        System.out.println(passwordStrength);
         input.close();
     }
 }
