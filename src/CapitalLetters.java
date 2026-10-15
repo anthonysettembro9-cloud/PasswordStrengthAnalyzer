@@ -1,6 +1,4 @@
 public class CapitalLetters {
-
-    int passwordScore = 0;
    
     public static int checkAllCaps(String password){
         int passwordScore = 0;

@@ -10,9 +10,9 @@ public class App {
         passwordScore += CapitalLetters.checkAllLower(password);
  
         passwordScore += PasswordLength.lengthChecker(password);
+        passwordScore += NumberChecker.numberCounter(password);
         
-        
-        if ((CapitalLetters.checkAllCaps(password) == 0) || (CapitalLetters.checkAllLower(password) == 0) || (PasswordLength.lengthChecker(password) == 0)){
+        if ((CapitalLetters.checkAllCaps(password) == 0) || (CapitalLetters.checkAllLower(password) == 0) || (PasswordLength.lengthChecker(password) == 0) || (NumberChecker.numberCounter(password) == 0)){
             passwordScore = 0;
         }
         System.out.println("Your password score: " + passwordScore);
