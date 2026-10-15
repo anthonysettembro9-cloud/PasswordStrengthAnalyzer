@@ -20,7 +20,7 @@ public class App {
         if (((lowerCasePresent == 0) || (upperCasePresent == 0) || (lengthValid == 0) || (numberScore) == 0) || (symbolScore == 0)){
             passwordScore = 0;
         }
-        System.out.println("Your password score: " + passwordScore);
+        System.out.println("Your password score: " + passwordScore + "/80");
         String passwordStrength= "";
         if (passwordScore == 0) {
             passwordStrength = "Invalid ❌";
